@@ -1,9 +1,9 @@
 # MultiThreaded-Airport-Control-System
  A  Java simulation modeling Air Traffic Control (ATC), emergency landings, and concurrent ground services.
 
-# ✈️ Asia Pacific Airport Simulation
+# Airport Simulation
 
-A robust, multi-threaded simulation of airport operations built in Java. This project demonstrates core concurrency principles by modeling complex interactions between aircraft, Air Traffic Control (ATC), and limited ground resources without deadlocks or race conditions.
+A multi-threaded simulation of airport operations built in Java. This project demonstrates core concurrency principles by modeling complex interactions between aircraft, Air Traffic Control (ATC) and ground resources without deadlocks.
 
 ## Key Features
 
@@ -16,7 +16,7 @@ A robust, multi-threaded simulation of airport operations built in Java. This pr
     * **Memory Visibility:** Uses `volatile` for ATC signal flags.
     * **Synchronized Logging:** A custom thread-safe Logger prevents console output corruption.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Language:** Java (JDK 8+)
 * **Concurrency Utilities:**
